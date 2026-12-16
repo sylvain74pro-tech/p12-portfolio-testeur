@@ -40,9 +40,31 @@ button:focus-visible {
     place-items: center;
     min-height: min(100vh, 900px);
     padding: 6rem 0 3rem;
-    color: white;
-    text-align: center;
-    background: #070924 url("images/portfolio.webp") center / cover;
+    color: #102844;
+    background:
+        linear-gradient(90deg, #f8fcffed, #f8fcffaf 44%, transparent 74%),
+        #edf5f8 url("images/bureau-testeur.webp") center / cover;
+}
+
+.bgimage .hero_title,
+.bgimage .hero_desc {
+    max-width: 55%;
+    text-wrap: balance;
+}
+
+@media (max-width: 767px) {
+    .bgimage {
+        background-position: 70% center;
+        background-image: linear-gradient(white, #ffffffdc 44%, #ffffff12 78%),
+            url("images/bureau-testeur.webp");
+        align-items: start;
+        text-align: center;
+    }
+
+    .bgimage .hero_title,
+    .bgimage .hero_desc {
+        max-width: 100%;
+    }
 }
 
 .hero_title {
