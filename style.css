@@ -1,3 +1,17 @@
+:root {
+    --blanc: white;
+    --navigation: rgba(8, 12, 35, 0.96);
+    --titre: #102844;
+    --fond: #edf5f8;
+    --voile: #f8fcffed;
+    --voile-leger: #f8fcffaf;
+    --voile-mobile: #ffffffdc;
+    --voile-mobile-leger: #ffffff12;
+    --ombre: #0003;
+    --icone: #176942;
+    --lien: #084b9d;
+}
+
 body {
     overflow-wrap: anywhere;
 }
@@ -6,12 +20,12 @@ body {
     position: fixed;
     top: 0;
     z-index: 1040;
-    background: white;
+    background: var(--blanc);
     padding: 1rem;
 }
 
 .navbar {
-    background: rgba(8, 12, 35, 0.96);
+    background: var(--navigation);
 }
 
 .navbar-brand {
@@ -21,7 +35,7 @@ body {
 }
 
 .navbar-dark .navbar-nav .nav-link {
-    color: white;
+    color: var(--blanc);
 }
 
 .nav-link:hover,
@@ -40,10 +54,10 @@ button:focus-visible {
     place-items: center;
     min-height: min(100vh, 900px);
     padding: 6rem 0 3rem;
-    color: #102844;
+    color: var(--titre);
     background:
-        linear-gradient(90deg, #f8fcffed, #f8fcffaf 44%, transparent 74%),
-        #edf5f8 url("images/bureau-testeur.webp") center / cover;
+        linear-gradient(90deg, var(--voile), var(--voile-leger) 44%, transparent 74%),
+        var(--fond) url("images/bureau-testeur.webp") center / cover;
 }
 
 .bgimage .hero_title,
@@ -55,7 +69,7 @@ button:focus-visible {
 @media (max-width: 767px) {
     .bgimage {
         background-position: 70% center;
-        background-image: linear-gradient(white, #ffffffdc 44%, #ffffff12 78%),
+        background-image: linear-gradient(var(--blanc), var(--voile-mobile) 44%, var(--voile-mobile-leger) 78%),
             url("images/bureau-testeur.webp");
         align-items: start;
         text-align: center;
@@ -92,7 +106,25 @@ h2 {
     height: auto;
     margin: auto;
     border-radius: 50%;
-    box-shadow: 0 0 18px #0003;
+    box-shadow: 0 0 18px var(--ombre);
+}
+
+.profile-details {
+    padding-left: 2rem;
+}
+
+.profile-details div {
+    display: list-item;
+}
+
+.profile-details dt,
+.profile-details dd {
+    display: inline;
+    font-weight: inherit;
+}
+
+footer address {
+    margin-bottom: 0;
 }
 
 .card,
@@ -113,9 +145,9 @@ footer {
 
 footer i {
     margin-bottom: 1rem;
-    color: #176942;
+    color: var(--icone);
 }
 
 footer a {
-    color: #084b9d;
+    color: var(--lien);
 }
