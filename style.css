@@ -1,101 +1,99 @@
-/******* GENERAL *******/
-/* spacing on all sections */
-#about,
-#skills,
-#portfolio,
-#contact {
-    margin-top: 4rem;
-    padding-top: 4rem;
-}
-#about h2,
-#skills h2,
-#portfolio h2,
-#contact h2 {
-    margin-bottom: 3rem;
-}
-#contact {
-    padding-bottom: 4rem;
+body {
+    overflow-wrap: anywhere;
 }
 
-/* display background dark color on navbar scroll */
-.navbarScroll.navbarDark {
-    background-color: #5b5b5b;
+.skip:focus {
+    position: fixed;
+    top: 0;
+    z-index: 1040;
+    background: white;
+    padding: 1rem;
 }
 
-/* hero background image */
-.bgimage {
-    height: 100vh;
-    max-height: 900px;
-    background: url("images/portfolio.webp");
-    background-size: cover;
-    position: relative;
+.navbar {
+    background: rgba(8, 12, 35, 0.96);
 }
-/* text css above hero image*/
-.hero_title {
-    font-size: 4.5rem;
+
+.navbar-brand {
+    font-size: clamp(1rem, 4vw, 1.25rem);
+    white-space: normal;
+    max-width: calc(100% - 5rem);
 }
-.hero_desc {
-    font-size: 2rem;
-}
-.hero-text {
-    text-align: center;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+
+.navbar-dark .navbar-nav .nav-link {
     color: white;
 }
 
-/* about */
-.imageAboutPage {
-    width: 100%;
-}
-.imageAboutPage {
-    border-radius: 50%;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+.nav-link:hover,
+.nav-link:focus {
+    text-decoration: underline;
 }
 
-/* skills */
-.skillsText.card {
-    height: 350px;
-    cursor: pointer;
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
 }
+
+.bgimage {
+    display: grid;
+    place-items: center;
+    min-height: min(100vh, 900px);
+    padding: 6rem 0 3rem;
+    color: white;
+    text-align: center;
+    background: #070924 url("images/portfolio.webp") center / cover;
+}
+
+.hero_title {
+    font-size: clamp(2rem, 5vw, 4.5rem);
+}
+
+.hero_desc {
+    font-size: clamp(1.15rem, 2.5vw, 2rem);
+}
+
+main section:not(#home),
+footer {
+    padding: 3rem 0;
+    scroll-margin-top: 4rem;
+}
+
+h2 {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.imageAboutPage {
+    display: block;
+    width: min(100%, 24rem);
+    height: auto;
+    margin: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 18px #0003;
+}
+
+.card,
+footer {
+    text-align: center;
+}
+
 .skillsText img {
     width: 100%;
     height: 150px;
     object-fit: contain;
 }
-#skills p {
-    text-align: center;
-}
-.skillsIcon {
-    font-size: 36px;
-    text-align: center;
-    width: 100%;
-}
-.card-title {
-    text-align: center;
-}
-.card:hover .skillsIcon {
-    color: #008000;
-}
-.skillsText:hover {
-    border: 1px solid #008000;
+
+.card-img-top {
+    aspect-ratio: 2.5;
+    object-fit: contain;
 }
 
-/* portfolio */
-#portfolio p {
-    text-align: center;
+footer i {
+    margin-bottom: 1rem;
+    color: #176942;
 }
 
-/* contact */
-.contactColumn {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+footer a {
+    color: #084b9d;
 }
-.contactColumn i {
-    color: #198754;
-}
-
-/* footer */

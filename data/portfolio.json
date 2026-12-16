@@ -2,19 +2,17 @@
     {
         "image": "projet-booki.webp",
         "title": "Booki",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "#"
+        "text": "J’ai intégré une page de réservation d’hébergements à partir de maquettes et adapté son affichage aux différents écrans."
     },
     {
         "image": "projet-mon-vieux-grimoire.webp",
-        "title": "Mon Vieux grimoire",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "#"
+        "title": "Mon Vieux Grimoire",
+        "text": "Une bibliothèque en ligne où les lecteurs peuvent partager des livres et les noter."
     },
     {
         "image": "projet-kasa.webp",
         "title": "Kasa",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "#"
+        "text": "Une application de location immobilière développée avec React. Chaque fiche présente les photos du logement, sa description et ses équipements.",
+        "link": "https://github.com/sylvain74pro-tech/projet-8-kasa"
     }
 ]
