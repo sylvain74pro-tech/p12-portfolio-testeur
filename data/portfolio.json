@@ -2,17 +2,25 @@
     {
         "image": "projet-booki.webp",
         "title": "Booki",
-        "text": "J’ai intégré une page de réservation d’hébergements à partir de maquettes et adapté son affichage aux différents écrans."
+        "text": "J’ai intégré une page de réservation d’hébergements à partir de maquettes et adapté son affichage aux différents écrans.",
+        "link": "https://github.com/sylvain74pro-tech/p03-booki"
     },
     {
-        "image": "projet-mon-vieux-grimoire.webp",
-        "title": "Mon Vieux Grimoire",
-        "text": "Une bibliothèque en ligne où les lecteurs peuvent partager des livres et les noter."
+        "image": "sophie-bluel.webp",
+        "title": "Sophie Bluel – Portfolio d’architecte",
+        "text": "J’ai développé un portfolio dynamique pour une architecte d’intérieur en utilisant JavaScript. J’ai intégré une galerie interactive avec des filtres par catégorie, un système de connexion et une interface permettant d’ajouter ou de supprimer des projets grâce à une API REST.",
+        "link": "https://github.com/sylvain74pro-tech/P07-Sophie-Bluel"
     },
     {
         "image": "projet-kasa.webp",
         "title": "Kasa",
         "text": "Une application de location immobilière développée avec React. Chaque fiche présente les photos du logement, sa description et ses équipements.",
         "link": "https://github.com/sylvain74pro-tech/projet-8-kasa"
+    },
+    {
+        "image": "accueil-print-it.webp",
+        "title": "Print-It",
+        "text": "J’ai dynamisé le site d’une imprimerie en développant un carrousel interactif en JavaScript. J’ai mis en place la navigation entre les images, le défilement en boucle et la mise à jour automatique des textes et des indicateurs de position.",
+        "link": "https://github.com/sylvain74pro-tech/p06-javascript-print-it"
     }
 ]
