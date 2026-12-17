@@ -1,32 +1,62 @@
 [
     {
+        "image": "test-logiciel.webp",
+        "title": "Tests fonctionnels",
+        "text": "Je rédige des scénarios de test et je compare le résultat obtenu au résultat attendu dans un cahier de recette."
+    },
+    {
+        "image": "jira.svg",
+        "title": "Gestion des anomalies",
+        "text": "Je reproduis les bugs et je décris dans Jira les étapes, le résultat observé et la gravité du problème."
+    },
+    {
+        "image": "strategie-test.webp",
+        "title": "Stratégie de test",
+        "text": "J’analyse les exigences et les risques pour choisir les fonctionnalités à tester en priorité."
+    },
+    {
+        "image": "cypressio.svg",
+        "title": "Automatisation avec Cypress",
+        "text": "J’automatise des parcours utilisateurs et je vérifie le comportement du site à chaque étape."
+    },
+    {
+        "image": "tests-api.svg",
+        "title": "Tests d’API",
+        "text": "Je vérifie les codes HTTP et le contenu des réponses pour les demandes valides et les cas d’erreur."
+    },
+    {
+        "image": "bilan-tests.webp",
+        "title": "Bilans de tests",
+        "text": "Je synthétise les résultats de la campagne et je signale les anomalies qui peuvent bloquer la mise en ligne."
+    },
+    {
+        "image": "wave.svg",
+        "title": "Accessibilité web",
+        "text": "Je contrôle les contrastes et la structure des titres avec WAVE, puis je vérifie la navigation au clavier."
+    },
+    {
+        "image": "optimisation-et-debug.webp",
+        "title": "Performance et débogage",
+        "text": "Je mesure les performances avec PageSpeed Insights, j’optimise les images et je corrige les erreurs de chargement."
+    },
+    {
+        "image": "git-github.svg",
+        "title": "Git et GitHub",
+        "text": "Je conserve les versions de mon code avec Git et je vérifie les déploiements sur GitHub Pages."
+    },
+    {
         "image": "html-css.webp",
-        "title": "HTML - CSS",
-        "text": "Intégration d’interfaces responsives et accessibles, utilisation de maquettes Figma, développement d’animations CSS"
+        "title": "HTML et CSS",
+        "text": "J’intègre des maquettes Figma et j’adapte la mise en page aux écrans mobiles et aux ordinateurs."
     },
     {
-        "image": "js.webp",
-        "title": "JavaScript",
-        "text": "Manipulation du DOM, création d’éléments dynamiques, gestion de données de formulaires"
-    },
-    {
-        "image": "react.webp",
-        "title": "React",
-        "text": "Création d’applications React, création de composants et manipulation de leur état"
+        "image": "javascript-react.svg",
+        "title": "JavaScript et React",
+        "text": "Je crée des composants réutilisables et des interfaces interactives comme les galeries et les carrousels."
     },
     {
         "image": "gestion-de-projet.webp",
         "title": "Gestion de projet",
-        "text": "Analyse des besoins du client, définition d’une solution adaptée et planification du projet"
-    },
-    {
-        "image": "optimisation-et-debug.webp",
-        "title": "Optimisation et débogage",
-        "text": "Correction des anomalies, amélioration du référencement et des performances, mise en ligne du site"
-    },
-    {
-        "image": "test-logiciel.webp",
-        "title": "Test",
-        "text": "Tests exploratoires, unitaires et d’intégration, définition d’une stratégie de test et rédaction d’un cahier de recette, automatisation de tests E2E et d’API"
+        "text": "Je traduis les besoins en tâches, je définis les priorités et je suis leur avancement sur un tableau Kanban."
     }
 ]
